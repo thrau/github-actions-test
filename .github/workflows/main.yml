@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  Try-Github-Actions:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out Git repository
+        uses: actions/checkout@v1
+
+      - name: Debug
+        run: python -m app
+
+      - name: Check Docker Env
+        run: docker run --rm ubuntu bash -c 'env'

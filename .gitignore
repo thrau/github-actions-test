@@ -1,0 +1,7 @@
+.eggs
+*.egg-info/
+.venv
+build/
+dist/
+*.swp
+__pycache__
