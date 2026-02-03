@@ -1,4 +1,4 @@
 import platform
 
-print("hello world")
+print("hello world!")
 print(platform.uname())
